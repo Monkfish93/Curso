@@ -1,0 +1,13 @@
+streamlit>=1.34.0
+groq
+pinecone-client>=3.0.0
+faiss-cpu
+python-dotenv
+pypdf
+docx2txt
+pandas
+sentence-transformers==2.7.0 # Versión compatible con las demás
+numpy
+huggingface_hub==0.23.0 # Versión compatible
+transformers>=4.41.0,<5 # Rango compatible
+httpx>=0.27,<1 # Rango compatible
